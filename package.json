@@ -9,7 +9,7 @@
   },
   "devDependencies": {
     "markdownlint-cli2": "0.25.0",
-    "prettier": "3.10.1"
+    "prettier": "3.10.3"
   },
   "overrides": {
     "markdownlint@0.42.0": {
